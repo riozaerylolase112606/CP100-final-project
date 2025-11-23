@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rio Zaeryl G. Olase | IT Digital Portfolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+  
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc; 
+        }
+        .nav-link:hover {
+            color: #05e097; 
+            transition: color 0.2s;
+        }
+        .section-header {
+            border-left: 5px solid #05d663;
+            padding-left: 1rem;
+        }
+        .card {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#home" class="text-2xl font-bold text-gray-900 tracking-wider">
+                    Rio Zaeryl G. Olase | CP100 Final Project
+
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-600 font-medium">Home</a>
+                    <a href="#certificates" class="nav-link text-gray-600 font-medium">Certificates</a>
+                    <a href="#projects" class="nav-link text-gray-600 font-medium">Projects</a>
+                    <a href="#contact" class="nav-link text-gray-600 font-medium">Contact</a>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-green-500">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-100">Home</a>
+                <a href="#certificates" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-100">Certificates</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-100">Projects</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-800 hover:bg-gray-100">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="py-20 md:py-32 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-10">
+                <!-- Text Content -->
+                <div class="md:w-3/5 text-center md:text-left">
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                        Hello, I'm <span class="text-green-600">Rio Zaeryl G. Olase</span>
+                    </h1>
+                    <h2 class="text-xl md:text-2xl text-gray-600 mb-6">
+                        Aspiring IT Professional 
+                    </h2>
+                    <p class="text-lg text-gray-700 mb-8 max-w-xl mx-auto md:mx-0">
+                        This digital portfolio is a compilation of my core IT skills, certified knowledge, and project outputs. It serves as a dynamic reference to track my growth and demonstrate my application of fundamental computing principles, current development tools, and problem solving solutions over time.
+                    </p>
+                    <a href="#certificates" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-lg text-white bg-green-600 hover:bg-green-700 transition duration-300 transform hover:scale-105">
+                        Explore My Certifications <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i>
+                    </a>
+                </div>
+
+                 <div class="md:w-2/5 flex justify-center">
+    <img src="olase.png"
+         alt="Profile"
+         class="rounded-full w-64 h-64 object-cover border-4 border-white shadow-2xl transition duration-500 hover:rotate-3">
+</div>
+
+
+        </section>
+
+        <section id="certificates" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl font-bold text-gray-900 mb-10 section-header">
+                    <i data-lucide="award" class="inline-block w-8 h-8 mr-3 text-green-600"></i> Coursera Certifications
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                    <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                        <img src="1.jpg" alt="Hardware Certificate Placeholder" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Foundations of Computer Hardware and Storage</h4>
+                        <p class="text-sm text-gray-500 mb-4">Authorized by Packt | Completed: Sep 15, 2025</p>
+                        <p class="text-gray-700 text-sm mb-4">
+                            Reflection: This course covers the fundamental concepts and evolution of computing systems by focusing on the physical layer. Understanding hardware and storage principles is crucial for analyzing performance issues and developing efficient software solutions that optimize resource utilization.
+                        </p>
+                        <a href="https://coursera.org/verify/ONZ2A48YYKCV" target="_blank" class="text-green-600 hover:text-green-800 text-sm font-medium flex items-center">
+                            Verify Certificate <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                        <img src="2.jpg" alt="AI Ethics Certificate Placeholder" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">AI Ethics, Responsible Use, and Creativity</h4>
+                        <p class="text-sm text-gray-500 mb-4">Authorized by University of Michigan | Completed: Sep 29, 2025</p>
+                        <p class="text-gray-700 text-sm mb-4">
+                            Reflection: This training addresses critical computing issues like bias and responsible use in emerging technologies. It highlights the importance of ethical design, a key principle in modern software development, ensuring solutions are fair and beneficial to society.
+                        </p>
+                        <a href="https://coursera.org/verify/2P07SSSN095J" target="_blank" class="text-green-600 hover:text-green-800 text-sm font-medium flex items-center">
+                            Verify Certificate <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                        <img src="3.jpg" alt="Python Certificate Placeholder" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Programming for Everybody (Getting Started with Python)</h4>
+                        <p class="text-sm text-gray-500 mb-4">Authorized by University of Michigan | Completed: Oct 15, 2025</p>
+                        <p class="text-gray-700 text-sm mb-4">
+                            Reflection: Mastered fundamental programming concepts like variables, loops, and data structures. Python is a current, powerful development tool used globally, and this foundation is key to creating scalable, readable, and maintainable software solutions.
+                        </p>
+                        <a href="https://coursera.org/verify/G6D8LYUAUI2P" target="_blank" class="text-green-600 hover:text-green-800 text-sm font-medium flex items-center">
+                            Verify Certificate <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                        <img src="4.jpg" alt="HTML/CSS Certificate Placeholder" class="rounded-lg mb-4 w-full h-auto">
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Build a Webpage with HTML and CSS</h4>
+                        <p class="text-sm text-gray-500 mb-4">Authorized by Board Infinity | Completed: Nov 12, 2025</p>
+                        <p class="text-gray-700 text-sm mb-4">
+                            Reflection: This course provided direct expertise in core web development tools (HTML for structure, CSS for presentation), directly applied in building this digital portfolio. It reinforces the fundamental concept of client-server architecture and responsive design principles.
+                        </p>
+                        <a href="https://coursera.org/verify/MJKV3X3KL98J" target="_blank" class="text-green-600 hover:text-green-800 text-sm font-medium flex items-center">
+                            Verify Certificate <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <div class="card bg-white p-6 rounded-xl border border-gray-200 lg:col-span-4 lg:mx-auto lg:w-1/4">
+                        <img src="codechum.jpg"
+                        <h4 class="text-xl font-semibold text-gray-900 mb-2">Python Programming 1</h4>
+                       <p class="text-sm text-gray-500 mb-4">Issued by CODECHUM  | Completed: Nov 23, 2025 </p>
+                        <p class="text-gray-700 text-sm mb-4">
+                            Achievement: Successfully completed Python Programming 1  in M014-CP 101 with an excellent score of 1683/1900. This achievement demonstrates the direct application of fundamental programming principles in a graded environment.
+                        </p>
+                        <a href="OlaseRioZaeryl.pdf" target="_blank" class="text-green-600 hover:text-green-800 text-sm font-medium flex items-center">
+                            View Certificate PDF <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-20 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl font-bold text-gray-900 mb-10 section-header">
+                    <i data-lucide="folder-open" class="inline-block w-8 h-8 mr-3 text-green-600"></i> Project Outputs & Works
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+
+                    <div class="card bg-white p-6 rounded-xl border border-gray-200">
+                        <h4 class="text-2xl font-semibold text-gray-900 mb-3">Daily Calorie and Water Intake Tracker (Python)</h4>
+                        <img src="photo_2025-11-23_18-54-53.jpg" alt="Python Tracker GUI Screenshot" class="rounded-lg mb-4 w-full h-auto">
+                        <p class="text-gray-700 mb-4">
+                            Description: This desktop application, built using Python and the Tkinter library, allows users to track their food intake (by calorie count) and water consumption in real-time. It provides a running log and a final daily summary, demonstrating data aggregation and user interface design.
+                        </p>
+                        <ul class="list-disc list-inside text-sm text-gray-600 space-y-2">
+                            <li>Computing Issue Addressed: Personal health monitoring and data tracking, solving the problem of manual logging through digital automation.</li>
+                            <li>Development Tools: Python 3 and the Tkinter GUI toolkit.</li>
+                            <li>Fundamental Principle: Data Structures (using lists to store food entries) and Algorithmic Thinking (using functions for data validation and summation).</li>
+                            <li>Growth Demonstration: Directly applies skills acquired from the *Programming for Everybody (Getting Started with Python)* certificate to create a functional application.</li>
+                        </ul>
+                        <div class="mt-4">
+                            <a href="#python-tracker-code" class="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-lg text-white bg-green-600 hover:bg-green-700 transition duration-300">
+                                View Code Artifact <i data-lucide="code" class="ml-2 w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    
+
+
+                </div>
+
+                <div id="python-tracker-code" class="mt-16 p-8 bg-white rounded-xl border border-gray-200">
+                    <h4 class="text-2xl font-bold text-gray-900 mb-4 flex items-center">
+                        <i data-lucide="code" class="w-6 h-6 mr-3 text-green-600"></i> Code Artifact: Daily Calorie and Water Intake Tracker
+                    </h4>
+                    <pre class="bg-gray-800 text-green-300 p-4 rounded-lg overflow-x-auto text-sm">
+<code>import tkinter as tk
+from tkinter import messagebox
+
+foods = []
+TWater = 0
+
+def add_food():
+    food = food_entry.get()
+    calories = cal_entry.get()
+
+    if food == "" or calories == "":
+        messagebox.showwarning("Missing Data", "Please enter both food name and calories.")
+        return
+
+    try:
+        calories = int(calories)
+    except ValueError:
+        messagebox.showerror("Invalid Input", "Calories must be a number.")
+        return
+
+    foods.append((food, calories))
+    summary_box.insert(tk.END, f"Food Added: {food} ({calories} calories)\n")
+
+    food_entry.delete(0, tk.END)
+    cal_entry.delete(0, tk.END)
+
+def add_water():
+    global TWater
+    water = water_entry.get()
+
+    if water == "":
+        messagebox.showwarning("Missing Data", "Please enter water intake.")
+        return
+
+    try:
+        water = float(water)
+    except ValueError:
+        messagebox.showerror("Invalid Input", "Water intake must be a number.")
+        return
+
+    TWater += water
+    summary_box.insert(tk.END, f"Water Added: {water} ml\n")
+
+    water_entry.delete(0, tk.END)
+
+def show_summary():
+    total_calories = sum(c for _, c in foods)
+
+    message = "====== DAILY SUMMARY ======\n"
+    if foods:
+        for f, c in foods:
+            message += f"- {f}: {c} calories\n"
+    else:
+        message += "No food added.\n"
+
+    message += f"\nTotal Calories: {total_calories}\n"
+    message += f"Total Water: {TWater} ml\n"
+
+    messagebox.showinfo("Daily Summary", message)
+
+window = tk.Tk()
+window.title("Daily Calorie & Water Intake Tracker")
+window.geometry("550x580")
+
+tk.Label(window, text="Food Name:").pack()
+food_entry = tk.Entry(window, width=50)
+food_entry.pack()
+
+tk.Label(window, text="Calories:").pack()
+cal_entry = tk.Entry(window, width=50)
+cal_entry.pack()
+
+tk.Button(window, text="Add Food", command=add_food, width=20).pack(pady=5)
+
+tk.Label(window, text="Water Intake (ml):").pack()
+water_entry = tk.Entry(window, width=50)
+water_entry.pack()
+
+tk.Button(window, text="Add Water", command=add_water, width=20).pack(pady=5)
+
+tk.Label(window, text="Activity Log:").pack()
+summary_box = tk.Text(window, height=10, width=45)
+summary_box.pack()
+
+tk.Button(window, text="Show Summary", command=show_summary, width=20).pack(pady=10)
+
+window.mainloop()</code></pre>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact" class="py-20 bg-gray-900 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h3 class="text-3xl font-bold mb-6">Get In Touch</h3>
+                <p class="text-gray-400 max-w-xl mx-auto mb-8">
+                    I am actively seeking opportunities and collaborations. Feel free to connect regarding any IT project or academic discussion.
+                </p>
+                <div class="flex justify-center space-x-6">
+                    <a href="mailto:your.email@example.com" class="p-3 bg-white text-gray-900 rounded-full hover:bg-gray-200 transition duration-300 transform hover:scale-110">
+                        <i data-lucide="mail" class="w-6 h-6"></i>
+                    </a>
+                    <a href="#" class="p-3 bg-white text-gray-900 rounded-full hover:bg-gray-200 transition duration-300 transform hover:scale-110">
+                        <i data-lucide="linkedin" class="w-6 h-6"></i>
+                    </a>
+                    <a href="#" class="p-3 bg-white text-gray-900 rounded-full hover:bg-gray-200 transition duration-300 transform hover:scale-110">
+                        <i data-lucide="github" class="w-6 h-6"></i>
+                    </a>
+                </div>
+                <p class="mt-10 text-sm text-gray-500">
+                    &copy; 2025 Rio Zaeryl G. Olase. Digital Portfolio.
+                </p>
+            </div>
+        </section>
+    </main>
+
+<section id="contact" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h3 class="text-3xl font-bold mb-6">Get In Touch</h3>
+        <p class="text-gray-400 max-w-xl mx-auto mb-8">
+            I am actively seeking opportunities and collaborations. Feel free to connect regarding any IT project or academic discussion.
+        </p>
+
+        <div class="text-gray-300 mb-6">
+            <p><strong>Contact Number:</strong> 09946862277</p>
+            <p><strong>Email:</strong> <a href="mailto:riozaerylolase@gmail.com" class="text-green-400 hover:underline">riozaerylolase@gmail.com</a></p>
+        </div>
+
+        <div class="flex justify-center space-x-6">
+            <a href="mailto:riozaerylolase@gmail.com" class="p-3 bg-white text-gray-900 rounded-full hover:bg-gray-200 transition duration-300 transform hover:scale-110">
+                <i data-lucide="mail" class="w-6 h-6"></i>
+            </a>
+            <a href="#" class="p-3 bg-white text-gray-900 rounded-full hover:bg-gray-200 transition duration-300 transform hover:scale-110">
+                <i data-lucide="linkedin" class="w-6 h-6"></i>
+            </a>
+            <a href="#" class="p-3 bg-white text-gray-900 rounded-full hover:bg-gray-200 transition duration-300 transform hover:scale-110">
+                <i data-lucide="github" class="w-6 h-6"></i>
+            </a>
+        </div>
+
+        <p class="mt-10 text-sm text-gray-500">
+            &copy; 2025 Rio Zaeryl G. Olase. Digital Portfolio.
+        </p>
+    </div>
+</section>
+
+         
+
+    </script>
+</body>
+</html>
